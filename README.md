@@ -14,8 +14,8 @@ Real SPY option data are used to estimate parameters of the **SABR stochastic vo
 ### Results
 - **Calibrated trends:** α increases slightly with maturity, ν decreases, and ρ ≈ −0.7, consistent with typical equity index smiles.  
 - **Monte Carlo pricing:** For the shortest maturity, ≈18.8 % of simulated paths hit the barrier.  
-  - Vanilla call price ≈ **13.6**  
-  - Up-and-out barrier call price ≈ **6.8**  
+  - Vanilla call price ≈ **13.39**  
+  - Up-and-out barrier call price ≈ **7.72**  
   The barrier removes upside scenarios, reducing the option value by roughly half.
 
 ### Files
